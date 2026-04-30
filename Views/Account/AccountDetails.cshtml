@@ -1,0 +1,157 @@
+@model WSR.Models.AccountModel
+
+@{
+    ViewData["Title"] = "Account Details";
+}
+
+
+@if (Model != null)
+{
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white text-center">
+                    <h4>Detalle de la cuenta</h4>
+                </div>                
+                <div class="card-body">
+					<form>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Código Cliente</label>
+                                    <input class="form-control bg-light" readonly value="@Model.CodCli" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Nombre Cliente</label>
+                                    <input class="form-control bg-light" readonly value="@Model.NomCli" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">NIT/Cédula</label>
+                                    <input class="form-control bg-light" readonly value="@Model.NitCli" />
+                                </div>
+                            </div>  
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Dígito Verificación</label>
+                                    <input class="form-control bg-light" readonly value="@Model.DigVer" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Tipo Identificación</label>
+                                    <input class="form-control bg-light" readonly value="@Model.TipIde" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Tipo Persona</label>
+                                    <input class="form-control bg-light" readonly value="@Model.TipPer" />
+                                </div>
+                            </div>  
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Código Ciudad</label>
+                                    <input class="form-control bg-light" readonly value="@Model.CodCiu" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Código Departamento</label>
+                                    <input class="form-control bg-light" readonly value="@Model.CodDep" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Código País</label>
+                                    <input class="form-control bg-light" readonly value="@Model.CodPai" />
+                                </div>
+                            </div>  
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Dirección Principal</label>
+                                    <input class="form-control bg-light" readonly value="@Model.Di1Cli" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Teléfono</label>
+                                    <input class="form-control bg-light" readonly value="@Model.Te1Cli" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input class="form-control bg-light" readonly value="@Model.EMail" />
+                                </div>
+                            </div>  
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Tipo Cliente</label>
+                                    <input class="form-control bg-light" readonly value="@Model.TipCli" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Apellido</label>
+                                    <input class="form-control bg-light" readonly value="@Model.Ap1Cli" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Nombre</label>
+                                    <input class="form-control bg-light" readonly value="@Model.Nom1Cli" />
+                                </div>
+                            </div>  
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Fecha Ingreso</label>
+                                    <input class="form-control bg-light" readonly value="@Model.FecIng" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Código Cliente Externo</label>
+                                    <input class="form-control bg-light" readonly value="@Model.CodCliExtr" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label class="form-label">Página Web</label>
+                                    <input class="form-control bg-light" readonly value="@Model.EMail" />
+                                </div>
+                            </div>  
+                        </div>    
+
+                        <a href="@Url.Action("Index")" class="btn btn-secondary">Back</a>                                                                                                                                     
+					</form>				
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+}
+else
+{
+    <div class="alert alert-warning">Account not found.</div>
+}
